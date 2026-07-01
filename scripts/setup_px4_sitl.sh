@@ -110,7 +110,7 @@ Launch the simulator:
 At the pxh> prompt, try:   commander takeoff     and    commander land
 
 PX4 exposes a MAVLink offboard UDP link on 127.0.0.1:14540 inside WSL.
-Connect the Valinor bridge (run it inside WSL, from the repo root):
+Connect the bridge (run it inside WSL, from the repo root):
     python src/mavlink_landing_bridge.py --connection udp:127.0.0.1:14540 --csv data/runs/<run>.csv
 
 See docs/px4_sitl_setup.md for the full walkthrough and Windows<->WSL networking notes.
